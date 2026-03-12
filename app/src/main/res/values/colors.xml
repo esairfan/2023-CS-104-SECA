@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#E54D5E</color> <!-- Red from palette -->
+    <color name="primaryVariant">#3B3149</color> <!-- Dark Purple from palette -->
+    <color name="secondaryColor">#C7B9A7</color> <!-- Beige from palette -->
+    <color name="backgroundColor">#1F242C</color> <!-- Charcoal from palette -->
+    <color name="greyColor">#757575</color> <!-- Standard Dark Grey -->
+
+    <color name="cardBackground">#3B3149</color>
+    <color name="textColorPrimary">#FFFFFF</color>
+    <color name="textColorSecondary">#C7B9A7</color>
+    <color name="textColorDark">#1F242C</color> <!-- Added dark text for light backgrounds -->
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
